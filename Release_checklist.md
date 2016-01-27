@@ -4,11 +4,12 @@ This is the checklist for the release of Darkserver.
 
 
 - 
-- [ ] Build the new rpm on Koji
+- [x] Build the new rpm on Koji
 - [ ] Import the rpm and any dependency to Fedora infra repo 
       - [ ] http://koji.fedoraproject.org/koji/buildinfo?buildID=708946 For python-elfdata
       - [ ] http://koji.fedoraproject.org/koji/buildinfo?buildID=708926 python-retask 
-      - [ ] http://koji.fedoraproject.org/koji/buildinfo?buildID=702298 python-django
+      - [ ] http://koji.fedoraproject.org/koji/taskinfo?taskID=12701422 darkserver
+
 - [x] Create the outage [ticket](https://fedorahosted.org/fedora-infrastructure/ticket/5076) and the mail [SOP](https://infrastructure.fedoraproject.org/infra/docs/outage.rst)
 - [ ] Update ansible repo as required
 - [ ] Send out update that everything is okay.
