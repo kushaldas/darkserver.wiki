@@ -11,5 +11,6 @@ This is the checklist for the release of Darkserver.
       - [ ] http://koji.fedoraproject.org/koji/taskinfo?taskID=12701552 darkserver
 
 - [x] Create the outage [ticket](https://fedorahosted.org/fedora-infrastructure/ticket/5076) and the mail [SOP](https://infrastructure.fedoraproject.org/infra/docs/outage.rst)
-- [ ] Update ansible repo as required
+- [ ] Update ansible repo as required (including staging details)
+- [ ] Create a staging environment.
 - [ ] Send out update that everything is okay.
